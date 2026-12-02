@@ -567,10 +567,15 @@
     {
       "category": "organization",
       "ja": "CLOQKS（クロックス）",
-      "ko": "CLOQKS(클록스)",
+      "ko": "클록스",
       "en_reference": "CLOQKS",
-      "note": "",
-      "tip_key": "cloqks"
+      "note": "2026-09-08: 일본어 시나리오 クロックス 10행은 클록스로 통일. 로마자 병기나 CLOQKS 단독 대사 표기를 만들지 않음.",
+      "tip_key": "cloqks",
+      "source_variants": [
+        "クロックス",
+        "CLOQKS（クロックス）"
+      ],
+      "translator_model": "Codex internal"
     },
     {
       "category": "organization",

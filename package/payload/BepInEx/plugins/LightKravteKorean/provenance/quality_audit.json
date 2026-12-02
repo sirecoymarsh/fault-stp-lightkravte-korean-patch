@@ -18,7 +18,7 @@
     "visible_japanese_kana"
   ],
   "fatal_findings": 0,
-  "review_findings": 42,
+  "review_findings": 38,
   "findings": {
     "long_display_segment": [
       {
@@ -134,24 +134,6 @@
         "segment": 0,
         "length": 68,
         "text": "일반인이 받기라도 한다면 첫날이 끝나기도 전에 이 세상 것이라 생각할 수 없는 정신적 고통을 겪으며 쇠약해 죽는다고 한다."
-      }
-    ],
-    "introduced_latin_word": [
-      {
-        "uid": "ch01-11:575:9b4ab831",
-        "ko": "게다가 리그스 씨도 미샤 씨도<br>CLOQKS(클록스) 학생이시죠?"
-      },
-      {
-        "uid": "ch02-01:421:90434ee8",
-        "ko": "라인바스타의 스승이라면… CLOQKS(클록스) 학원의<br>로아 리드사이드 선생님 아니에요?"
-      },
-      {
-        "uid": "ch02-02:112:67c5900d",
-        "ko": "CLOQKS(클록스)의 교원이었다고요!"
-      },
-      {
-        "uid": "ch03-02:206:a28605e0",
-        "ko": "그야, 나도 이래 봬도<br>CLOQKS 고등학원 학생인 모양이니까."
       }
     ],
     "repeated_source_divergence": [

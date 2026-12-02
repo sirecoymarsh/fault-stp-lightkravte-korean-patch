@@ -1,4 +1,4 @@
-# Fault StP LIGHTKRAVTE 한국어 패치 v1.0.1
+# Fault StP LIGHTKRAVTE 한국어 패치 v1.0.2
 
 ## 범위
 
@@ -51,6 +51,11 @@ powershell -ExecutionPolicy Bypass -File .\Restore-KoreanPatch.ps1
 패치는 Windows의 `맑은 고딕`을 우선 사용합니다. 없으면 Noto Sans CJK KR,
 Noto Sans KR, 나눔고딕 순으로 찾습니다. 설치된 지원 글꼴이 하나도 없으면 한국어가
 정상 표시되지 않습니다.
+
+## 변경 기록
+
+- v1.0.2: 기존 번역 교정 21행(관용 표현, 수신자 존대, 세라로 정중체 5행 등),
+  클록스 표기 통일(대사 4행과 Tips 1항목)
 
 ## 무결성
 

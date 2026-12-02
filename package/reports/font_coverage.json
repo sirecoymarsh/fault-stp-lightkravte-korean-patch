@@ -10,17 +10,17 @@
   },
   "shipped_primary_fonts": [
     {
-      "path": "C:\\Users\\CadriacLord\\Documents\\Codex\\2026-07-25\\new-chat\\work\\fonts\\30_FOT-SkipStd-B.otf",
+      "path": "P:\\AI\\Codex\\projects\\_migrated_c_documents_codex\\2026-07-25\\new-chat\\work\\fonts\\30_FOT-SkipStd-B.otf",
       "bytes": 6986188,
       "required_codepoints_supported": 101
     },
     {
-      "path": "C:\\Users\\CadriacLord\\Documents\\Codex\\2026-07-25\\new-chat\\work\\fonts\\31_FOT-ModeMinAStd-B.otf",
+      "path": "P:\\AI\\Codex\\projects\\_migrated_c_documents_codex\\2026-07-25\\new-chat\\work\\fonts\\31_FOT-ModeMinAStd-B.otf",
       "bytes": 2768664,
       "required_codepoints_supported": 101
     },
     {
-      "path": "C:\\Users\\CadriacLord\\Documents\\Codex\\2026-07-25\\new-chat\\work\\fonts\\32_Zcool_TsangerYuYangT_W03.otf",
+      "path": "P:\\AI\\Codex\\projects\\_migrated_c_documents_codex\\2026-07-25\\new-chat\\work\\fonts\\32_Zcool_TsangerYuYangT_W03.otf",
       "bytes": 1562900,
       "required_codepoints_supported": 93
     }

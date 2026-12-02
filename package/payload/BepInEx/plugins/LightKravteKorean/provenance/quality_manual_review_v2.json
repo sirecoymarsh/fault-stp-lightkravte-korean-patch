@@ -1,21 +1,22 @@
 {
   "version": 2,
   "project": "Fault StP LIGHTKRAVTE Korean localization",
-  "generated_at_utc": "2026-07-28T01:15:56.289170+00:00",
+  "generated_at_utc": "2026-12-02T06:44:33.092251+00:00",
   "reviewer": "Codex internal model",
   "scope": "all 46 non-fatal candidates from the final quality pass",
   "source_bindings": {
-    "quality_audit_json_sha256": "d08aef0b72acf4dffd73d3a943799475d83343b1570386e718577964fe479b4f",
-    "translations_tree_sha256": "22d7a58bafc62f456ee64263f941046cd19da65a62e9afb1425a166fdb3f70cd",
+    "quality_audit_json_sha256": "e26c45da30523937241fbb1ec80288deeb131a743db47ebe45175ed42360cc9f",
+    "translations_tree_sha256": "aad5a53785c9191f3bde28dc62463aa6ccf9f2f4e89c46039de9c307107c25a7",
     "packets_tree_sha256": "43cd303b42cf202f374e08d834ebef870a04872ff024aa4d7d5c5c81bea84e71"
   },
   "summary": {
     "original_candidates_reviewed": 46,
     "findings_corrected": 4,
     "rows_corrected": 5,
-    "current_candidates_retained": 42,
+    "resolved_in_v1_0_2": 4,
+    "current_candidates_retained": 38,
     "fatal_findings": 0,
-    "current_review_findings": 42
+    "current_review_findings": 38
   },
   "corrections": [
     {
@@ -68,6 +69,33 @@
       ]
     }
   ],
+  "resolved_in_v1_0_2": {
+    "category": "introduced_latin_word",
+    "finding": "cloqks_hangul_spelling_unified",
+    "reason": "v1.0.2에서 대사 속 CLOQKS 로마자 표기를 한국어 독음 '클록스'로 통일했다. 공식 로마자 표기는 Tips의 cloqks 항목 설명에만 남긴다.",
+    "rows": [
+      {
+        "uid": "ch01-11:575:9b4ab831",
+        "before": "게다가 리그스 씨도 미샤 씨도<br>CLOQKS(클록스) 학생이시죠?",
+        "after": "게다가 리그스 씨도 미샤 씨도<br>클록스 학생이시죠?"
+      },
+      {
+        "uid": "ch02-01:421:90434ee8",
+        "before": "라인바스타의 스승이라면… CLOQKS(클록스) 학원의<br>로아 리드사이드 선생님 아니에요?",
+        "after": "라인바스타의 스승이라면… 클록스 학원의<br>로아 리드사이드 선생님 아니에요?"
+      },
+      {
+        "uid": "ch02-02:112:67c5900d",
+        "before": "CLOQKS(클록스)의 교원이었다고요!",
+        "after": "클, 클록스의 교원이셨다고요!"
+      },
+      {
+        "uid": "ch03-02:206:a28605e0",
+        "before": "그야, 나도 이래 봬도<br>CLOQKS 고등학원 학생인 모양이니까.",
+        "after": "그야, 나도 이래 봬도<br>클록스 고등학원 학생인 모양이니까."
+      }
+    ]
+  },
   "retained_findings": [
     {
       "category": "long_display_segment",
@@ -276,42 +304,6 @@
         "segment": 0,
         "length": 68,
         "text": "일반인이 받기라도 한다면 첫날이 끝나기도 전에 이 세상 것이라 생각할 수 없는 정신적 고통을 겪으며 쇠약해 죽는다고 한다."
-      }
-    },
-    {
-      "category": "introduced_latin_word",
-      "disposition": "retained_after_context_review",
-      "reason": "CLOQKS는 작품의 공식 로마자 브랜드 표기이며 오자가 아니다. 초기 출현에는 한국어 독음도 병기되어 있다.",
-      "finding": {
-        "uid": "ch01-11:575:9b4ab831",
-        "ko": "게다가 리그스 씨도 미샤 씨도<br>CLOQKS(클록스) 학생이시죠?"
-      }
-    },
-    {
-      "category": "introduced_latin_word",
-      "disposition": "retained_after_context_review",
-      "reason": "CLOQKS는 작품의 공식 로마자 브랜드 표기이며 오자가 아니다. 초기 출현에는 한국어 독음도 병기되어 있다.",
-      "finding": {
-        "uid": "ch02-01:421:90434ee8",
-        "ko": "라인바스타의 스승이라면… CLOQKS(클록스) 학원의<br>로아 리드사이드 선생님 아니에요?"
-      }
-    },
-    {
-      "category": "introduced_latin_word",
-      "disposition": "retained_after_context_review",
-      "reason": "CLOQKS는 작품의 공식 로마자 브랜드 표기이며 오자가 아니다. 초기 출현에는 한국어 독음도 병기되어 있다.",
-      "finding": {
-        "uid": "ch02-02:112:67c5900d",
-        "ko": "CLOQKS(클록스)의 교원이었다고요!"
-      }
-    },
-    {
-      "category": "introduced_latin_word",
-      "disposition": "retained_after_context_review",
-      "reason": "CLOQKS는 작품의 공식 로마자 브랜드 표기이며 오자가 아니다. 초기 출현에는 한국어 독음도 병기되어 있다.",
-      "finding": {
-        "uid": "ch03-02:206:a28605e0",
-        "ko": "그야, 나도 이래 봬도<br>CLOQKS 고등학원 학생인 모양이니까."
       }
     },
     {

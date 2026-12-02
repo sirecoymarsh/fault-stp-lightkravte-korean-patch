@@ -8,6 +8,17 @@
 
 ![한국어 언어 선택기](docs/images/language-selector-ko.jpg)
 
+## v1.0.2
+
+- 기존 번역 교정 21행: 관용 표현, 수신자에 맞춘 존대, 말더듬 표기,
+  세라로의 정중체 5행 등
+- 「클록스」 표기 통일: 대사 4행과 용어 Tips 1항목. Tips에는 약자 설명으로
+  `CLOQKS`를 1회만 남김
+- 플러그인 DLL은 v1.0.1과 동일
+- 검증: v1.0.1 대비 변경 22항목, CHECKSUMS 184/184 일치, 설치·복원 fixture PASS,
+  Windows Defender 검사 이상 없음
+- 실제 게임 플레이 화면 확인은 아직 하지 않음
+
 ## v1.0.1
 
 - 시나리오 대사·내레이션 6,746개, 관리 텍스트 425개
@@ -29,7 +40,7 @@ v1.0.1은 사용자의 요청에 따라 게임을 직접 실행하지 않고 빌
 ## 설치
 
 1. 게임을 완전히 종료합니다.
-2. `dist/FaultStP_LIGHTKRAVTE_Korean_v1.0.1.zip`을 게임 폴더 밖에 풉니다.
+2. `dist/FaultStP_LIGHTKRAVTE_Korean_v1.0.2.zip`을 게임 폴더 밖에 풉니다.
 3. 압축을 푼 폴더에서 다음을 실행합니다.
 
 ```powershell
@@ -74,11 +85,11 @@ powershell -ExecutionPolicy Bypass -File .\Restore-KoreanPatch.ps1
 
 ## 무결성
 
-v1.0.1 배포 ZIP:
+v1.0.2 배포 ZIP:
 
 ```text
-SHA-256 56588A685467408DACF1E0B9BED79AB54AA5CB50DF05F28B240BC28519C6A800
-Size    1,267,771 bytes
+SHA-256 B5DB3D082181053152419320F4FD6292A19FED7B97DBEBA700A27017A2DDC3CB
+Size    1,268,437 bytes
 ```
 
 `package/`는 최종 배포 ZIP의 루트와 바이트 단위로 동일한 사본입니다. 설치기는
@@ -88,8 +99,8 @@ Size    1,267,771 bytes
 
 ## 저장소 구성
 
-- `dist/`: v1.0.0·v1.0.1 배포 ZIP과 SHA-256
-- `package/`: 현재 v1.0.1의 무결성 검증 가능한 압축 해제 패키지
+- `dist/`: v1.0.0·v1.0.1·v1.0.2 배포 ZIP과 SHA-256
+- `package/`: 현재 v1.0.2의 무결성 검증 가능한 압축 해제 패키지
 - `src/`: BepInEx/Harmony 런타임 플러그인 소스 스냅샷
 - `docs/images/`: 실제 게임 GUI 검증 화면
 
