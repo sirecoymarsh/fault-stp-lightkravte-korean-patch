@@ -121,7 +121,7 @@
 | グラスクラフターズギルド | 글라스크래프터 길드 | Glasskravters Guild |  |
 | ファーマーズギルド | 농부 길드 | Farmers Guild |  |
 | ギルド | 길드 | Guild |  |
-| CLOQKS（クロックス） | CLOQKS(클록스) | CLOQKS | `tip:cloqks` |
+| CLOQKS（クロックス） / クロックス | 클록스 | CLOQKS | `tip:cloqks`; 시나리오 10행 통일(2026-09-08) |
 | MADEC | MADEC | MADEC | 단계명과 영문 코드명은 원문 그대로 유지. `tip:madec` |
 | グレイヴェール | 그레이베일 | Ghreyveil |  |
 

@@ -1,8 +1,8 @@
 {
   "format": 1,
   "package_id": "kr.cadriaclord.lightkravte.korean",
-  "version": "1.0.1",
-  "created_utc": "2026-07-28T01:26:44.557365+00:00",
+  "version": "1.0.2",
+  "created_utc": "2026-12-02T06:45:20.058870+00:00",
   "target": "Fault StP LIGHTKRAVTE / Unity 2020.3.7f1 / Mono / Windows x64",
   "source_locale": "ja",
   "target_locale": "ko",
@@ -232,7 +232,7 @@
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\PATCH_INFO.json",
       "length": 579,
-      "sha256": "94BD783A55E9280D589C7C60E38A7D1AE0F666C46A8C3F80850CFAED5EF2B6BC"
+      "sha256": "F51048CF35170222C8193D24B81E10C86943EE3FA81494E5C30AEDA4051AC6B6"
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\provenance\\audit.json",
@@ -271,13 +271,13 @@
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\provenance\\font_coverage.json",
-      "length": 1236,
-      "sha256": "1B1B4ADF3FAF16C4EEF639FE2A5D43E0651E825830D3E7EF5B3AC6B97013D41F"
+      "length": 1272,
+      "sha256": "D2606A9127F46333915F16D753D0E0C696B6096FCCD369C50A4EB8756C27A810"
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\provenance\\glossary.md",
-      "length": 21627,
-      "sha256": "77F3417747B99B9DABD5E78426EBBD5F7B47FCBDCDCE9AE5D5E82C1C1CCB5FCE"
+      "length": 21370,
+      "sha256": "5B60817464C9AD1B389FB86260A996E083ABFE7118F5CBC8963058FC9B6B0A5D"
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\provenance\\language_contract.json",
@@ -316,23 +316,23 @@
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\provenance\\quality_audit.json",
-      "length": 16216,
-      "sha256": "D08AEF0B72ACF4DFFD73D3A943799475D83343B1570386E718577964FE479B4F"
+      "length": 15555,
+      "sha256": "E26C45DA30523937241FBB1EC80288DEEB131A743DB47EBE45175ED42360CC9F"
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\provenance\\quality_audit.md",
-      "length": 588,
-      "sha256": "1B5348F92AF29E5151EB0070BED21B0EE0DF4227CB60DE78AB6F6AA967C90B10"
+      "length": 558,
+      "sha256": "AE7B345A7B77FFB4D7270EB5D07CAB4DE92358861D51B2423972637EC73C8641"
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\provenance\\quality_manual_review_v2.json",
-      "length": 31978,
-      "sha256": "2657A76AD5AEEC585523E51A3E19F0B0034884E137C81D9795582409D885371C"
+      "length": 31600,
+      "sha256": "D8C53E354DD878CD2CA526E836C67F3F8B7342E2F8FBA70BEBB11FDB726FBDF9"
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\provenance\\quality_manual_review_v2.md",
-      "length": 4961,
-      "sha256": "37FE9B6273517B6E9B570DEC994F173959E20DE3409F6A0D70CB58FF2AB3D108"
+      "length": 5930,
+      "sha256": "6B107832D8652F3ED963E0AA411A546FAB7F8AC10F4A07E02AF31DCE5CC3849C"
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\provenance\\ruby_localization.json",
@@ -361,13 +361,13 @@
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\provenance\\terminology.json",
-      "length": 41712,
-      "sha256": "34560ED16C9B50B09F48A4B134E5336F9C967F7EDACC2D1FA4BAF2AB7C2DC75F"
+      "length": 40525,
+      "sha256": "5E4A6692CE74FFE84C2D63DB0DD2F93D3E6D89792AE8942BC1A83B63F457504C"
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\provenance\\translation_build_manifest.json",
       "length": 7869,
-      "sha256": "E2CDEA82CD7B93C34CD5DB04DC706C4D116879AF5EF821342D0FF3E97DECA9C0"
+      "sha256": "7C864A01C130390D0B170CE5562BA5F42A94E44241A8DACEA74E64544E51E896"
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\provenance\\validate_language_selector_fix.py",
@@ -431,13 +431,13 @@
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\translations\\ch01\\ch01-04.part01.jsonl",
-      "length": 10696,
-      "sha256": "EA863963C80352CB4489A39BC955FD005C4806314CA4CC644D1D215889E61B54"
+      "length": 10606,
+      "sha256": "1E13D99C24D89E1F6846C746D899B2C78C875DECB27BCB61E75D36D9DFD14E5D"
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\translations\\ch01\\ch01-04.part02.jsonl",
-      "length": 9797,
-      "sha256": "732EA44952259B00E6E1694D64DF95BE7D3676CB27EB18D92F67C36B6C3C218B"
+      "length": 9800,
+      "sha256": "CA14CDF183F86EF4CADA463481A225D30F820754684F577BE118F265FEB17929"
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\translations\\ch01\\ch01-04.part03.jsonl",
@@ -451,8 +451,8 @@
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\translations\\ch01\\ch01-06.part01.jsonl",
-      "length": 10736,
-      "sha256": "35D2299CC54ED55CF5B8E431035F7D857E2B09B4D700E513D0E0EEC7E9730AF6"
+      "length": 10745,
+      "sha256": "8561AD713DEA64424871B2CF8543E19E5BB42C4DA2CBB5F54443B995B0F8A5AD"
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\translations\\ch01\\ch01-06.part02.jsonl",
@@ -476,8 +476,8 @@
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\translations\\ch01\\ch01-07.part03.jsonl",
-      "length": 11035,
-      "sha256": "894E7E8CCBAB1D374E823F1257D4CF83AAC214E68676524A46ED9D213DA0E5AE"
+      "length": 11046,
+      "sha256": "559BA835FC4051C6DC2136156B25E9AA48DED9102D1BB0A60D7E3F0082EB577D"
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\translations\\ch01\\ch01-07.part04.jsonl",
@@ -531,8 +531,8 @@
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\translations\\ch01\\ch01-11.part03.jsonl",
-      "length": 9547,
-      "sha256": "2213B3D219909FA9BBD24F56701D81D06F1A08805DA5891069DD468DDEC6D62F"
+      "length": 9439,
+      "sha256": "216635E42BCD1DCB925E91BE0768CEE32012F30F15EF00D4A015675934DDE8BD"
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\translations\\ch01\\ch01-11.part04.jsonl",
@@ -571,13 +571,13 @@
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\translations\\ch02\\ch02-01.part03.jsonl",
-      "length": 2314,
-      "sha256": "3F1643DA52957B1B850ADD50E69F753AFFC9482146214D0829A8806FC710F3CC"
+      "length": 2306,
+      "sha256": "51F55BA78F174F8073A9DA578AB2855555C461944A60ABDF5C002E4773F3A338"
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\translations\\ch02\\ch02-02.part01.jsonl",
-      "length": 9927,
-      "sha256": "743D0A43C1B73212BBF8E0E3858A0EFA6B5C88F6759C6446D34439EA1EE7ADD5"
+      "length": 9924,
+      "sha256": "4A6B78DF158CA768F62D5E2FAEDA3E2D1A5B0D9EF2ABABF918D578B3B57854BE"
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\translations\\ch02\\ch02-02.part02.jsonl",
@@ -586,8 +586,8 @@
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\translations\\ch02\\ch02-03.part01.jsonl",
-      "length": 305,
-      "sha256": "9783BF54C57AE37AC51D5434274FAA619C1636209E5897B170EC1174295C0F6A"
+      "length": 313,
+      "sha256": "D37F03B087DFB58CA31F5C6CBAEF48C9027B6B566BEEFEE0B06FADACEE019DAF"
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\translations\\ch02\\ch02-04.part01.jsonl",
@@ -606,8 +606,8 @@
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\translations\\ch02\\ch02-07.part01.jsonl",
-      "length": 10038,
-      "sha256": "BA575842CA534C92858D56CC38DD6FE93EC1F61BE73D436D3F75CEBB420B5DD1"
+      "length": 10141,
+      "sha256": "618E010E3F74A687F2527D6BDBE4114452760FA09122C9E061509A2BA389F8ED"
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\translations\\ch02\\ch02-07.part02.jsonl",
@@ -656,8 +656,8 @@
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\translations\\ch02\\ch02-12.part05.jsonl",
-      "length": 9841,
-      "sha256": "1C3C28CFDA082A76CEBA10F2935216AECD7B052D35F68ABBD17F348F8153B69E"
+      "length": 9858,
+      "sha256": "B787842A160BF75AA583397ABB7A83D7BAF1DFD1CA11DCF7AD9BD833E88D66F9"
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\translations\\ch02\\ch02-12.part06.jsonl",
@@ -691,8 +691,8 @@
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\translations\\ch02\\ch02-15.part01.jsonl",
-      "length": 7568,
-      "sha256": "85F87F42100B8A5B0C57F1F91B93FD69DC61F8FB431FF5FE5BF3227407DE7784"
+      "length": 7633,
+      "sha256": "6C61D7754AC437C020D2453096DDCFD6E9433E614C5D57BFF3E4F913DA46A438"
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\translations\\ch02\\ch02-16.part01.jsonl",
@@ -706,8 +706,8 @@
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\translations\\ch02\\ch02-17.part02.jsonl",
-      "length": 4778,
-      "sha256": "3CE48442B2A0D654A1A7779C5EF7F31B9BAF41C9C943551F553436DF69FF0AC8"
+      "length": 4785,
+      "sha256": "A1F2230BA30A3D314A7646961D80E3E368F92959B88F77C23AF6E6267C58680B"
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\translations\\ch02\\ch02-18.part01.jsonl",
@@ -726,8 +726,8 @@
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\translations\\ch02\\ch02-20.part01.jsonl",
-      "length": 9057,
-      "sha256": "F1B89BC8F22F302B5F35E7E541964A88CE20636E4C7F4CFA7DC548D3CD0264FC"
+      "length": 9060,
+      "sha256": "EDAE9CFF582ACAAA2BF03ADC4D00F4F4878C7A518769F0FBD59D685F372CEB96"
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\translations\\ch02\\ch02-20.part02.jsonl",
@@ -751,8 +751,8 @@
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\translations\\ch03\\ch03-02.part01.jsonl",
-      "length": 8419,
-      "sha256": "13075C80853B9DCFED9CFA2C1E3A001E06821870D4AE9C2C4265A32D0CF682DC"
+      "length": 8322,
+      "sha256": "7A4A8D9201B01FE238E76E8EAF930768EFD04166310CA2C041B7907EA927AB16"
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\translations\\ch03\\ch03-02.part02.jsonl",
@@ -776,8 +776,8 @@
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\translations\\ch03\\ch03-03.part02.jsonl",
-      "length": 9222,
-      "sha256": "6E57358B2945DF00A068D1B64E1285EAD18D3E0110AFF303B73F04EE3CE963A0"
+      "length": 9319,
+      "sha256": "43DB6B9A8361F9121C66A9280C8E2B5755AB1E65EE606E8246A2EE3D882315FE"
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\translations\\ch03\\ch03-03.part03.jsonl",
@@ -846,8 +846,8 @@
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\translations\\ch03\\ch03-10.part01.jsonl",
-      "length": 2708,
-      "sha256": "E145E0005D72E82A409ABFED7069685FD4E7DE600A2C2A5D136A372FEB4C7D1F"
+      "length": 2741,
+      "sha256": "ED14EA4B17E9C7A4BB3FDD2AFEE678025162191E2E915DA7FC48AE14D98BBDB3"
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\translations\\managed\\CharacterNames.jsonl",
@@ -871,8 +871,8 @@
     },
     {
       "path": "BepInEx\\plugins\\LightKravteKorean\\translations\\managed\\Tips.jsonl",
-      "length": 21404,
-      "sha256": "C8EB7100620786FA98CDC7F3039856D2E529A9C7BB72BD8DB4B9F941AFA748AF"
+      "length": 21421,
+      "sha256": "D91236214FF16B1EB80D1E0492E5EC825CAF40D70C0E47390C55E802E8A05329"
     },
     {
       "path": "doorstop_config.ini",

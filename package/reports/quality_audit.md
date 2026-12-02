@@ -3,12 +3,11 @@
 - 스크립트 엔트리: 6746/6746
 - 구조 검증 완료: True
 - 치명적 발견: 0
-- 수동 검토 후보: 42
+- 수동 검토 후보: 38
 - 판정: PASS
 
 ## 범주별 집계
 
-- `introduced_latin_word`: 4
 - `long_display_segment`: 19
 - `repeated_source_divergence`: 19
 
